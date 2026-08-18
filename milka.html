@@ -1,0 +1,2093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milka | An Ode to Rare Grace, Laughter, and Devotion</title>
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,400;1,600;1,700&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  
+  <style>
+    :root {
+      --bg-dark: #0d0207;
+      --bg-wine: #1f0512;
+      --card-bg: rgba(30, 7, 18, 0.72);
+      --card-border: rgba(243, 166, 190, 0.22);
+      --card-glow: rgba(227, 65, 114, 0.3);
+      --rose-vivid: #e3386d;
+      --rose-soft: #f8adc4;
+      --rose-blush: #fdf0f4;
+      --gold-primary: #e6be68;
+      --gold-light: #fae8b4;
+      --gold-glow: rgba(230, 190, 104, 0.35);
+      --text-white: #ffffff;
+      --text-creme: #fcf5f8;
+      --text-soft: #e5cad5;
+      --text-muted: #bda3b0;
+      
+      --font-display: 'Cinzel Decorative', 'Playfair Display', Georgia, serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-classic: 'Cinzel', serif;
+      --font-poetry: 'Cormorant Garamond', Georgia, serif;
+      --font-script: 'Alex Brush', cursive;
+      --font-cursive: 'Pinyon Script', cursive;
+      --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-creme);
+      font-family: var(--font-poetry);
+      line-height: 1.85;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    ::selection {
+      background: var(--rose-vivid);
+      color: #ffffff;
+    }
+
+    /* ==================== 1. LUXURY FIXED BACKGROUND SYSTEM ==================== */
+    .body-bg-layer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .body-bg-image {
+      position: absolute;
+      top: -5%;
+      left: -5%;
+      width: 110%;
+      height: 110%;
+      background-image: url('milka/WhatsApp Image 2026-08-18 at 9.17.16 PM.jpeg');
+      background-size: cover;
+      background-position: center 25%;
+      filter: blur(12px) brightness(0.28) saturate(1.3);
+      transform: scale(1.05);
+      transition: transform 0.3s ease-out;
+      will-change: transform;
+    }
+
+    .body-bg-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 50% 15%, rgba(68, 12, 38, 0.72) 0%, rgba(22, 3, 12, 0.88) 50%, rgba(10, 1, 5, 0.97) 100%);
+    }
+
+    .body-noise-texture {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+      background-size: 24px 24px;
+      opacity: 0.6;
+    }
+
+    /* Ambient Floating Glow Orbs */
+    .atmospheric-glow {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(120px);
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.45;
+      animation: floatAura 20s ease-in-out infinite alternate;
+    }
+
+    .glow-aura-1 {
+      top: 5%;
+      left: 10%;
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle, rgba(227, 56, 109, 0.55), transparent 70%);
+    }
+
+    .glow-aura-2 {
+      top: 50%;
+      right: 5%;
+      width: 550px;
+      height: 550px;
+      background: radial-gradient(circle, rgba(230, 190, 104, 0.4), transparent 70%);
+      animation-delay: -8s;
+    }
+
+    .glow-aura-3 {
+      bottom: 5%;
+      left: 30%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(145, 28, 72, 0.45), transparent 70%);
+      animation-delay: -14s;
+    }
+
+    @keyframes floatAura {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(45px, -35px) scale(1.15); }
+      100% { transform: translate(-35px, 45px) scale(0.92); }
+    }
+
+    /* Falling Petals & Gold Dust Canvas */
+    #particles-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* Container */
+    .container {
+      position: relative;
+      z-index: 10;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ==================== 2. LUXURY TOP NAVIGATION BAR ==================== */
+    .luxury-navbar {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 8px 16px;
+      background: rgba(32, 6, 18, 0.78);
+      border: 1px solid rgba(243, 166, 190, 0.3);
+      border-radius: 999px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.6), 0 0 25px rgba(227, 56, 109, 0.25);
+      transition: all 0.35s ease;
+    }
+
+    .nav-brand {
+      font-family: var(--font-classic);
+      font-size: 0.95rem;
+      letter-spacing: 3px;
+      color: var(--gold-light);
+      font-weight: 700;
+      padding: 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-link-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-soft);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-link-btn:hover {
+      background: rgba(227, 56, 109, 0.25);
+      border-color: rgba(243, 166, 190, 0.45);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .nav-audio-btn {
+      background: linear-gradient(135deg, rgba(227, 56, 109, 0.35), rgba(230, 190, 104, 0.25));
+      border: 1px solid rgba(230, 190, 104, 0.5);
+      color: var(--gold-light);
+    }
+
+    /* ==================== 3. CINEMATIC HERO SECTION ==================== */
+    .hero-stage {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 120px 20px 70px;
+      position: relative;
+    }
+
+    .morning-greeting-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(135deg, rgba(230, 190, 104, 0.18), rgba(227, 56, 109, 0.15));
+      border: 1px solid rgba(230, 190, 104, 0.45);
+      padding: 9px 28px;
+      border-radius: 999px;
+      color: var(--gold-light);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      margin-bottom: 24px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 0 35px rgba(230, 190, 104, 0.2);
+      animation: morningBadgePulse 4s ease-in-out infinite alternate;
+    }
+
+    @keyframes morningBadgePulse {
+      0% { transform: scale(1); box-shadow: 0 0 20px rgba(230, 190, 104, 0.15); }
+      100% { transform: scale(1.03); box-shadow: 0 0 40px rgba(230, 190, 104, 0.45); }
+    }
+
+    .morning-greeting-title {
+      font-family: var(--font-script);
+      font-size: 3.2rem;
+      color: var(--rose-soft);
+      line-height: 1.3;
+      max-width: 860px;
+      margin-bottom: 35px;
+      text-shadow: 0 4px 25px rgba(227, 56, 109, 0.6);
+    }
+
+    /* THE SIGNATURE HERO PORTRAIT & NAME COMPOSITION */
+    .hero-milka-centerpiece {
+      position: relative;
+      width: 360px;
+      height: 440px;
+      margin: 10px auto 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-glowing-mandala {
+      position: absolute;
+      top: -50px;
+      left: -50px;
+      right: -50px;
+      bottom: -50px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(227, 56, 109, 0.4) 0%, rgba(230, 190, 104, 0.25) 45%, transparent 70%);
+      filter: blur(25px);
+      z-index: 1;
+      animation: rotateAura 30s linear infinite;
+    }
+
+    @keyframes rotateAura {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .hero-photo-portal {
+      position: absolute;
+      width: 300px;
+      height: 390px;
+      border-radius: 220px 220px 40px 40px;
+      overflow: hidden;
+      border: 3px solid rgba(243, 166, 190, 0.6);
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.85), 0 0 50px rgba(227, 56, 109, 0.45);
+      z-index: 2;
+      background: #18030e;
+      transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.6s ease;
+    }
+
+    .hero-photo-portal img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+      filter: saturate(1.15) contrast(1.05);
+      transition: transform 0.8s ease;
+    }
+
+    .hero-milka-centerpiece:hover .hero-photo-portal {
+      transform: scale(1.04) translateY(-5px);
+      box-shadow: 0 35px 90px rgba(227, 56, 109, 0.65), 0 0 70px rgba(230, 190, 104, 0.4);
+    }
+
+    .hero-milka-centerpiece:hover .hero-photo-portal img {
+      transform: scale(1.08);
+    }
+
+    .hero-regal-name {
+      position: absolute;
+      bottom: -28px;
+      z-index: 3;
+      font-family: var(--font-display);
+      font-size: 6.2rem;
+      font-weight: 900;
+      letter-spacing: 12px;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #ffffff 0%, #ffeaf1 45%, #e6be68 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 15px 35px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 45px rgba(227, 56, 109, 0.8));
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .hero-subtext-quote {
+      font-size: 1.55rem;
+      color: var(--text-soft);
+      max-width: 760px;
+      margin: 30px auto 40px;
+      font-style: italic;
+      line-height: 1.6;
+      text-shadow: 0 2px 15px rgba(0,0,0,0.8);
+    }
+
+    .hero-actions-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .btn-gold-luxury {
+      background: linear-gradient(135deg, #e6be68 0%, #b88a32 100%);
+      color: #1a040d;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 18px 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      cursor: pointer;
+      box-shadow: 0 12px 35px rgba(230, 190, 104, 0.45);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .btn-gold-luxury:hover {
+      transform: translateY(-4px) scale(1.04);
+      box-shadow: 0 20px 50px rgba(230, 190, 104, 0.7);
+      color: #000;
+    }
+
+    .btn-rose-luxury {
+      background: linear-gradient(135deg, rgba(227, 56, 109, 0.9), rgba(145, 20, 60, 0.95));
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 18px 36px;
+      border-radius: 999px;
+      border: 1px solid rgba(243, 166, 190, 0.4);
+      cursor: pointer;
+      box-shadow: 0 12px 35px rgba(227, 56, 109, 0.45);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-rose-luxury:hover {
+      transform: translateY(-4px) scale(1.04);
+      box-shadow: 0 20px 50px rgba(227, 56, 109, 0.75);
+      border-color: #fff;
+    }
+
+    /* ==================== 4. SACRED SCRIPTURE MONUMENT ==================== */
+    .scripture-section {
+      padding: 80px 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .scripture-altar {
+      background: linear-gradient(145deg, rgba(42, 8, 25, 0.88), rgba(18, 3, 11, 0.96));
+      border: 2px solid rgba(230, 190, 104, 0.5);
+      border-radius: 30px;
+      padding: 50px 60px;
+      max-width: 920px;
+      width: 100%;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.8), 0 0 45px rgba(230, 190, 104, 0.2);
+      backdrop-filter: blur(24px);
+    }
+
+    .scripture-altar::before {
+      content: '❝';
+      position: absolute;
+      top: 15px;
+      left: 35px;
+      font-size: 6rem;
+      color: rgba(230, 190, 104, 0.12);
+      font-family: var(--font-serif);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .scripture-icon {
+      font-size: 2.2rem;
+      color: var(--gold-primary);
+      margin-bottom: 15px;
+      filter: drop-shadow(0 0 15px var(--gold-primary));
+    }
+
+    .scripture-proclamation {
+      font-family: var(--font-serif);
+      font-size: 2.1rem;
+      font-style: italic;
+      color: var(--gold-light);
+      line-height: 1.55;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.8);
+    }
+
+    .scripture-citation {
+      font-family: var(--font-classic);
+      font-size: 1rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--rose-soft);
+      font-weight: 700;
+    }
+
+    .scripture-commentary {
+      margin-top: 20px;
+      font-size: 1.35rem;
+      color: var(--text-soft);
+      font-style: italic;
+    }
+
+    /* ==================== 5. EDITORIAL NARRATIVE CHAPTERS ==================== */
+    .narrative-showcase {
+      padding: 100px 0;
+    }
+
+    .section-eyebrow-luxury {
+      text-align: center;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--rose-vivid);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section-title-grand {
+      text-align: center;
+      font-family: var(--font-serif);
+      font-size: 3.4rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 1px;
+      text-shadow: 0 4px 30px rgba(0, 0, 0, 0.9);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle-script {
+      text-align: center;
+      font-family: var(--font-script);
+      font-size: 2.4rem;
+      color: var(--gold-light);
+      margin-bottom: 60px;
+    }
+
+    .chapters-timeline {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .chapter-card-luxury {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 26px;
+      padding: 46px 48px;
+      backdrop-filter: blur(24px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
+      position: relative;
+      overflow: hidden;
+      transition: all 0.45s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .chapter-card-luxury:hover {
+      transform: translateY(-6px);
+      border-color: rgba(243, 166, 190, 0.6);
+      box-shadow: 0 28px 75px rgba(227, 56, 109, 0.35);
+    }
+
+    .chapter-badge-royal {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-classic);
+      font-size: 0.82rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .chapter-headline {
+      font-family: var(--font-serif);
+      font-size: 2.1rem;
+      color: #ffffff;
+      margin-bottom: 22px;
+      line-height: 1.35;
+    }
+
+    .chapter-prose-body {
+      font-size: 1.32rem;
+      color: var(--text-soft);
+      line-height: 1.9;
+      text-align: justify;
+    }
+
+    .chapter-prose-body p {
+      margin-bottom: 18px;
+    }
+
+    .chapter-prose-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .chapter-card-highlight {
+      background: linear-gradient(145deg, rgba(58, 12, 36, 0.92), rgba(24, 4, 15, 0.98));
+      border: 2px solid rgba(230, 190, 104, 0.6);
+      box-shadow: 0 25px 75px rgba(227, 56, 109, 0.4);
+    }
+
+    /* ==================== 6. GALLERY OF ALL 11 MOMENTS ==================== */
+    .gallery-showcase {
+      padding: 100px 0;
+    }
+
+    .gallery-masonry {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 36px;
+    }
+
+    .moment-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 26px;
+      overflow: hidden;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+      transition: all 0.45s cubic-bezier(0.165, 0.84, 0.44, 1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .moment-card:hover {
+      transform: translateY(-9px);
+      border-color: var(--rose-soft);
+      box-shadow: 0 30px 70px rgba(227, 56, 109, 0.45);
+    }
+
+    .moment-media {
+      position: relative;
+      width: 100%;
+      height: 420px;
+      overflow: hidden;
+      background: #14020a;
+      cursor: pointer;
+    }
+
+    .moment-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.85s cubic-bezier(0.165, 0.84, 0.44, 1), filter 0.6s ease;
+    }
+
+    .moment-card:hover .moment-media img {
+      transform: scale(1.08);
+    }
+
+    .moment-pill-badge {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      background: rgba(18, 3, 10, 0.8);
+      border: 1px solid rgba(243, 166, 190, 0.45);
+      color: var(--gold-light);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      backdrop-filter: blur(10px);
+      z-index: 3;
+    }
+
+    .moment-zoom-action {
+      position: absolute;
+      bottom: 18px;
+      right: 18px;
+      background: var(--rose-vivid);
+      color: #fff;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      opacity: 0;
+      transform: scale(0.7);
+      transition: all 0.35s ease;
+      z-index: 3;
+      box-shadow: 0 6px 20px rgba(227, 56, 109, 0.6);
+    }
+
+    .moment-card:hover .moment-zoom-action {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .moment-details {
+      padding: 30px 28px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .moment-caption-title {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .moment-caption-prose {
+      font-size: 1.22rem;
+      color: var(--text-soft);
+      line-height: 1.75;
+      margin-bottom: 22px;
+    }
+
+    .moment-footer-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(243, 166, 190, 0.18);
+      padding-top: 16px;
+      font-family: var(--font-cursive);
+      font-size: 1.45rem;
+      color: var(--gold-primary);
+    }
+
+    .heart-cherish-btn {
+      background: rgba(227, 56, 109, 0.15);
+      border: 1px solid rgba(227, 56, 109, 0.35);
+      color: var(--rose-soft);
+      padding: 6px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .heart-cherish-btn:hover {
+      background: var(--rose-vivid);
+      color: #ffffff;
+      transform: scale(1.08);
+      box-shadow: 0 6px 20px rgba(227, 56, 109, 0.5);
+    }
+
+    /* ==================== 7. RESILIENCE & PRIDE SANCTUARY ==================== */
+    .resilience-haven {
+      padding: 100px 0;
+    }
+
+    .resilience-vault {
+      background: radial-gradient(circle at center, rgba(58, 14, 36, 0.95) 0%, rgba(20, 3, 12, 0.98) 100%);
+      border: 2px solid rgba(230, 190, 104, 0.5);
+      border-radius: 36px;
+      padding: 70px 60px;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.85), 0 0 60px rgba(227, 56, 109, 0.3);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .resilience-vault-title {
+      font-family: var(--font-serif);
+      font-size: 3rem;
+      color: #ffffff;
+      margin-bottom: 24px;
+    }
+
+    .resilience-vault-prose {
+      font-size: 1.45rem;
+      color: var(--text-soft);
+      line-height: 1.95;
+      max-width: 920px;
+      margin: 0 auto 28px;
+      text-align: justify;
+    }
+
+    .resilience-pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
+      margin: 45px 0 20px;
+      text-align: left;
+    }
+
+    .pillar-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(243, 166, 190, 0.25);
+      border-radius: 20px;
+      padding: 28px 24px;
+      transition: all 0.35s ease;
+    }
+
+    .pillar-card:hover {
+      background: rgba(227, 56, 109, 0.15);
+      border-color: var(--rose-soft);
+      transform: translateY(-4px);
+    }
+
+    .pillar-icon {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+      color: var(--gold-primary);
+    }
+
+    .pillar-heading {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .pillar-text {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ==================== 8. WAX SEAL CONFESSION LETTER ==================== */
+    .wax-letter-stage {
+      padding: 70px 0;
+      text-align: center;
+    }
+
+    .wax-seal-container {
+      display: inline-block;
+      cursor: pointer;
+      background: rgba(46, 10, 27, 0.7);
+      border: 2px dashed rgba(230, 190, 104, 0.5);
+      padding: 38px 55px;
+      border-radius: 28px;
+      transition: all 0.4s ease;
+      box-shadow: 0 15px 45px rgba(0, 0, 0, 0.6);
+    }
+
+    .wax-seal-container:hover {
+      transform: translateY(-6px) scale(1.02);
+      border-color: var(--gold-primary);
+      background: rgba(62, 14, 38, 0.9);
+      box-shadow: 0 25px 65px rgba(227, 56, 109, 0.4);
+    }
+
+    .royal-wax-stamp {
+      width: 80px;
+      height: 80px;
+      background: radial-gradient(circle, #d4224e, #6e0821);
+      border-radius: 50%;
+      margin: 0 auto 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 2.2rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7), inset 0 3px 8px rgba(255, 255, 255, 0.4);
+      border: 2px solid #ea5278;
+      animation: heartbeatSeal 2.2s infinite;
+    }
+
+    @keyframes heartbeatSeal {
+      0% { transform: scale(1); }
+      14% { transform: scale(1.12); }
+      28% { transform: scale(1); }
+      42% { transform: scale(1.12); }
+      70% { transform: scale(1); }
+    }
+
+    .wax-envelope-title {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .wax-envelope-desc {
+      font-family: var(--font-sans);
+      font-size: 1.05rem;
+      color: var(--gold-light);
+    }
+
+    /* ==================== 9. PLAYFUL INTERACTION & VERDICT ==================== */
+    .playful-haven {
+      padding: 90px 0 140px;
+      text-align: center;
+    }
+
+    .playful-box {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 32px;
+      padding: 60px 45px;
+      max-width: 860px;
+      margin: 0 auto;
+      backdrop-filter: blur(25px);
+      box-shadow: 0 25px 75px rgba(0, 0, 0, 0.7);
+    }
+
+    .playful-title {
+      font-family: var(--font-serif);
+      font-size: 2.7rem;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .playful-intro {
+      font-size: 1.4rem;
+      color: var(--text-soft);
+      margin-bottom: 40px;
+    }
+
+    .playful-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .interactive-btn {
+      padding: 18px 36px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 1.05rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-action-yes {
+      background: linear-gradient(135deg, #e3386d 0%, #a41642 100%);
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(227, 56, 109, 0.5);
+    }
+
+    .btn-action-yes:hover {
+      transform: translateY(-4px) scale(1.06);
+      box-shadow: 0 18px 45px rgba(227, 56, 109, 0.75);
+    }
+
+    .btn-action-humor {
+      background: rgba(230, 190, 104, 0.18);
+      color: var(--gold-light);
+      border-color: rgba(230, 190, 104, 0.5);
+    }
+
+    .btn-action-humor:hover {
+      background: rgba(230, 190, 104, 0.35);
+      color: #fff;
+      transform: translateY(-4px) scale(1.06);
+    }
+
+    .verdict-reveal-box {
+      margin-top: 40px;
+      padding: 30px;
+      border-radius: 24px;
+      background: rgba(227, 56, 109, 0.18);
+      border: 1px solid rgba(227, 56, 109, 0.5);
+      display: none;
+      animation: revealCard 0.6s ease forwards;
+    }
+
+    @keyframes revealCard {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .verdict-heading {
+      font-family: var(--font-script);
+      font-size: 2.5rem;
+      color: var(--rose-soft);
+      margin-bottom: 10px;
+    }
+
+    .verdict-message {
+      font-size: 1.3rem;
+      color: #ffffff;
+      line-height: 1.7;
+    }
+
+    /* ==================== 10. MODALS: LIGHTBOX & PARCHMENT ==================== */
+    .lightbox-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(10, 2, 7, 0.96);
+      backdrop-filter: blur(25px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .lightbox-modal.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .lightbox-card {
+      max-width: 1000px;
+      width: 100%;
+      max-height: 90vh;
+      background: rgba(34, 7, 20, 0.98);
+      border: 1px solid rgba(243, 166, 190, 0.35);
+      border-radius: 28px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      box-shadow: 0 30px 100px rgba(0,0,0,0.95), 0 0 50px rgba(227, 56, 109, 0.4);
+      position: relative;
+    }
+
+    @media (max-width: 820px) {
+      .lightbox-card {
+        grid-template-columns: 1fr;
+        max-height: 85vh;
+        overflow-y: auto;
+      }
+      .lightbox-photo-stage {
+        height: 340px !important;
+      }
+    }
+
+    .lightbox-photo-stage {
+      width: 100%;
+      height: 100%;
+      background: #080104;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-photo-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #0d0208;
+    }
+
+    .lightbox-info-stage {
+      padding: 45px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .modal-close-royal {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-size: 1.6rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+      z-index: 10;
+    }
+
+    .modal-close-royal:hover {
+      background: var(--rose-vivid);
+      transform: rotate(90deg);
+    }
+
+    .letter-modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(8, 2, 5, 0.96);
+      backdrop-filter: blur(30px);
+      z-index: 2100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .letter-modal.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .parchment-letter-royal {
+      background: linear-gradient(135deg, #fffaf6 0%, #f7eee4 100%);
+      color: #2b0c16;
+      max-width: 800px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 55px 52px;
+      border-radius: 24px;
+      box-shadow: 0 35px 100px rgba(0, 0, 0, 0.95), 0 0 60px rgba(230, 190, 104, 0.5);
+      position: relative;
+      font-family: var(--font-poetry);
+      border: 3px solid #dfc3a1;
+    }
+
+    .parchment-letter-royal h2 {
+      font-family: var(--font-serif);
+      font-size: 2.5rem;
+      color: #631024;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .parchment-letter-royal p {
+      font-size: 1.32rem;
+      line-height: 1.9;
+      margin-bottom: 20px;
+      color: #36121d;
+      text-align: justify;
+    }
+
+    .parchment-sign-off {
+      margin-top: 35px;
+      text-align: right;
+      font-family: var(--font-script);
+      font-size: 2.6rem;
+      color: #8c1735;
+    }
+
+    /* Floating Heart on Click */
+    .flying-heart {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      font-size: 1.8rem;
+      animation: heartAscend 1.6s ease-out forwards;
+    }
+
+    @keyframes heartAscend {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6) rotate(0deg); }
+      50% { transform: translate(calc(-50% + var(--shiftX)), calc(-50% - 70px)) scale(1.35) rotate(var(--shiftR)); opacity: 0.95; }
+      100% { transform: translate(calc(-50% + var(--shiftX)), calc(-50% - 150px)) scale(1.6) rotate(var(--shiftR)); opacity: 0; }
+    }
+
+    /* Footer */
+    footer {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 60px 20px 45px;
+      border-top: 1px solid rgba(243, 166, 190, 0.18);
+      background: rgba(14, 2, 8, 0.92);
+    }
+
+    .footer-emblem {
+      font-size: 2.4rem;
+      color: var(--rose-vivid);
+      margin-bottom: 16px;
+      display: inline-block;
+      animation: floatHeartEmblem 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatHeartEmblem {
+      from { transform: translateY(0); }
+      to { transform: translateY(-8px); }
+    }
+
+    .footer-dedication {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    .footer-fine-print {
+      font-family: var(--font-classic);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero-regal-name {
+        font-size: 4.2rem;
+        letter-spacing: 6px;
+        bottom: -20px;
+      }
+      .hero-milka-centerpiece {
+        width: 280px;
+        height: 350px;
+      }
+      .hero-photo-portal {
+        width: 240px;
+        height: 310px;
+      }
+      .morning-greeting-title {
+        font-size: 2.3rem;
+      }
+      .section-title-grand {
+        font-size: 2.4rem;
+      }
+      .section-subtitle-script {
+        font-size: 1.9rem;
+      }
+      .scripture-altar {
+        padding: 35px 24px;
+      }
+      .scripture-proclamation {
+        font-size: 1.6rem;
+      }
+      .chapter-card-luxury {
+        padding: 34px 24px;
+      }
+      .chapter-headline {
+        font-size: 1.7rem;
+      }
+      .chapter-prose-body {
+        font-size: 1.18rem;
+      }
+      .resilience-vault {
+        padding: 40px 24px;
+      }
+      .resilience-vault-title {
+        font-size: 2.2rem;
+      }
+      .resilience-vault-prose {
+        font-size: 1.25rem;
+      }
+      .parchment-letter-royal {
+        padding: 38px 24px;
+      }
+      .luxury-navbar {
+        width: 90%;
+        justify-content: space-around;
+        padding: 6px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FIXED IMMERSIVE BACKGROUND WITH MILKA AS THE CANVAS BACKDROP -->
+  <div class="body-bg-layer">
+    <div class="body-bg-image" id="parallaxBg"></div>
+    <div class="body-bg-overlay"></div>
+    <div class="body-noise-texture"></div>
+  </div>
+
+  <!-- ATMOSPHERIC AURA LIGHTS -->
+  <div class="atmospheric-glow glow-aura-1"></div>
+  <div class="atmospheric-glow glow-aura-2"></div>
+  <div class="atmospheric-glow glow-aura-3"></div>
+
+  <!-- FLOATING ROSE PETALS & GOLD DUST CANVAS -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- LUXURY FLOATING NAVBAR -->
+  <nav class="luxury-navbar">
+    <div class="nav-brand">👑 MILKA</div>
+    <a href="#narrative" class="nav-link-btn">Truth</a>
+    <a href="#gallery" class="nav-link-btn">Moments</a>
+    <a href="#resilience" class="nav-link-btn">Strength</a>
+    <button class="nav-link-btn nav-audio-btn" id="audioToggleBtn" title="Play romantic ambient melody">
+      <span id="audioIcon">🎵</span> <span id="audioText">Melody</span>
+    </button>
+  </nav>
+
+  <div class="container">
+
+    <!-- ==========================================================
+         HERO SECTION: TEASING MORNING & LAYERED REGAL ENTRANCE
+         ========================================================== -->
+    <section class="hero-stage" id="home">
+      
+      <div class="morning-greeting-pill">
+        <span>☀️</span>
+        <span>A Gentle Teasing Sunrise</span>
+      </div>
+
+      <h2 class="morning-greeting-title">
+        Good morning sunshine. Did the sun arise because morning arrived, or did dawn simply awaken early to admire your elegance?
+      </h2>
+
+      <!-- Her Portrait Layered Seamlessly Behind Her Regal Name -->
+      <div class="hero-milka-centerpiece">
+        <div class="hero-glowing-mandala"></div>
+        <div class="hero-photo-portal">
+          <img src="milka/WhatsApp Image 2026-08-18 at 9.14.02 PM.jpeg" alt="Milka Radiant Elegance" />
+        </div>
+        <h1 class="hero-regal-name">MILKA</h1>
+      </div>
+
+      <p class="hero-subtext-quote">
+        A tranquil sanctuary dedicated to the most captivating smile, the deepest laughter, and an authentic admiration spoken with reverence and clarity.
+      </p>
+
+      <div class="hero-actions-cluster">
+        <a href="#narrative" class="btn-gold-luxury">
+          <span>Read My Truth</span> <span>➜</span>
+        </a>
+        <a href="#gallery" class="btn-rose-luxury">
+          <span>Explore Your Radiance (11 Frames)</span> <span>🌹</span>
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================================
+         SACRED SCRIPTURE MONUMENT
+         ========================================================== -->
+    <section class="scripture-section">
+      <div class="scripture-altar">
+        <div class="scripture-icon">👑</div>
+        <div class="scripture-proclamation">
+          "Many women do noble things, but you surpass them all. You are entirely beautiful, my beloved, and grace surrounds your every step."
+        </div>
+        <div class="scripture-citation">Proverbs 31:29 ❦ Song of Solomon 4:7</div>
+        <div class="scripture-commentary">
+          In a crowded world of fleeting shadows, your light shines singular, pure, and unmistakable.
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         EDITORIAL NARRATIVE CHAPTERS (HYPHEN FREE)
+         ========================================================== -->
+    <section class="narrative-showcase" id="narrative">
+      
+      <div class="section-eyebrow-luxury">Unvarnished Honesty</div>
+      <h2 class="section-title-grand">The Symphony of Knowing You</h2>
+      <div class="section-subtitle-script">From quiet high school corridors to university horizons</div>
+
+      <div class="chapters-timeline">
+
+        <!-- Chapter 1 -->
+        <div class="chapter-card-luxury">
+          <div>
+            <div class="chapter-badge-royal">
+              <span>Chapter I</span> <span>❦</span> <span>The Quiet Genesis</span>
+            </div>
+            <h3 class="chapter-headline">An Ordinary Encounter That Became Extraordinary</h3>
+            <div class="chapter-prose-body">
+              <p>
+                When our pathways first intersected in high school, it began as an ordinary gathering of students sharing time and routine. Yet, as the weeks unfolded, what began in simple proximity gently blossomed into deep attraction.
+              </p>
+              <p>
+                Truthfully, my attention was first arrested by your charming smile and sheer beauty. Yet the genuine gift was discovering your authentic personality during that year of quiet wonder. Upon concluding that schooling level, I carried the quiet hope that life would grant me the privilege to behold your radiance once more, to listen to your voice, and to bask in that rich, deep laugh of yours that spreads joy as naturally as morning light.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 2 -->
+        <div class="chapter-card-luxury">
+          <div>
+            <div class="chapter-badge-royal">
+              <span>Chapter II</span> <span>❦</span> <span>A Symphony of Joy</span>
+            </div>
+            <h3 class="chapter-headline">That Magnetic, Unforgettable Laughter</h3>
+            <div class="chapter-prose-body">
+              <p>
+                There is a rare music in how you laugh. It is so heartfelt, deep, and endearing that it disarms every burden around you. It travels straight to the soul, bright and infectious, leaving an imprint long after the sound has faded.
+              </p>
+              <p>
+                I may not know every intricate chamber of your heart yet, but I know without hesitation that learning who you are, understanding your thoughts, and listening to your dreams is something genuinely precious and deeply worth every single moment.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 3: Highlighted Royal Card for Discipline & Character -->
+        <div class="chapter-card-luxury chapter-card-highlight">
+          <div>
+            <div class="chapter-badge-royal" style="color: var(--gold-light);">
+              <span>Chapter III</span> <span>👑</span> <span>Deliberate Devotion</span>
+            </div>
+            <h3 class="chapter-headline" style="color: #ffffff;">The World Has Many, Yet My Heart Chooses You</h3>
+            <div class="chapter-prose-body">
+              <p>
+                I cannot deny the reality that the world is filled with beautiful and accomplished women. Beauty exists everywhere, yet my attraction does not wander or waver. The reason I hold this steadfast attraction for you is because I actively choose the discipline of my mind and body.
+              </p>
+              <p>
+                Maturity is not the absence of options; it is the intentional decision to honor what is genuine. I believe with all my soul in taking full responsibility for commitment, remaining unwavering in loyalty, and treating the chemistry between two kindred spirits with absolute reverence.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 4 -->
+        <div class="chapter-card-luxury">
+          <div>
+            <div class="chapter-badge-royal">
+              <span>Chapter IV</span> <span>❦</span> <span>Beyond Numbers and Bygone Days</span>
+            </div>
+            <h3 class="chapter-headline">Refusing Past Shadows</h3>
+            <div class="chapter-prose-body">
+              <p>
+                I recognize that you have walked a little further ahead of me in years, but serendipity and divine timing paid no attention to dates when our lives touched. Age dissolves before true understanding and mutual respect.
+              </p>
+              <p>
+                We both carry our own past chapters, including past heartbreaks and trials. Yet I refuse to allow past sorrows to become a bondage that closes the door to the beautiful souls and blessings walking into my present. The past is merely a teacher, not a cage.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 5 -->
+        <div class="chapter-card-luxury">
+          <div>
+            <div class="chapter-badge-royal">
+              <span>Chapter V</span> <span>❦</span> <span>Vulnerability and Sincerity</span>
+            </div>
+            <h3 class="chapter-headline">Honesty Without Pressure</h3>
+            <div class="chapter-prose-body">
+              <p>
+                Human beings often meet remarkable people, yet fear paralyzes them. The dread of potential hurt or fear of the unknown convinces many to bury their feelings and remain pessimistic when something rare is within view. I choose clarity over fear.
+              </p>
+              <p>
+                Our recent conversations feel fresh, vibrant, and uplifting, and I cherish every conversation. I am not asking you to become my girlfriend today; I simply wanted to lay my heart bare with honesty and respect. May this confession bring peace to your heart, without disturbing the warm harmony we share.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================================
+         GALLERY OF ALL 11 PHOTOS WITH BESPOKE REFLECTIONS
+         ========================================================= -->
+    <section class="gallery-showcase" id="gallery">
+      
+      <div class="section-eyebrow-luxury">Visual Poetry</div>
+      <h2 class="section-title-grand">Milka in Eleven Frames</h2>
+      <div class="section-subtitle-script">Every expression tells a story of grace, joy, and breathtaking spirit</div>
+
+      <div class="gallery-masonry">
+
+        <!-- Photo 1 -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/WhatsApp Image 2026-08-18 at 9.14.00 PM.jpeg', 'Wild Joy Under Open Skies', 'Arms raised towards heaven, embracing freedom and infinite sunshine across the green valley. Your spirit cannot be contained by small spaces.')">
+            <span class="moment-pill-badge">Unbound Freedom</span>
+            <img src="milka/WhatsApp Image 2026-08-18 at 9.14.00 PM.jpeg" alt="Milka Celebrating Open Skies" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">Unbound Freedom Under Sunshine</h4>
+            <p class="moment-caption-prose">
+              With your hands raised high in triumph amidst the lush landscape, your posture radiates unfiltered joy. You look like someone who welcomes life with open arms and fearless hope.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Pure Radiance</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/WhatsApp Image 2026-08-18 at 9.14.02 PM.jpeg', 'Gentle Charm by the Garden', 'A playful glance, the white knit beret resting like a crown, and a subtle smile that holds a thousand captivating thoughts.')">
+            <span class="moment-pill-badge">Subtle Allure</span>
+            <img src="milka/WhatsApp Image 2026-08-18 at 9.14.02 PM.jpeg" alt="Milka Smiling by the Garden" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">The Enchantment of a Sideways Glance</h4>
+            <p class="moment-caption-prose">
+              Standing beside the garden greenery in your white hat, that coy and charming gaze over your shoulder holds an elegance that quietens the noise of the entire world.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Gentle Mystery</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/WhatsApp Image 2026-08-18 at 9.14.03 PM.jpeg', 'Sunshine and Sweet Smiles', 'Standing tall under the warm sun, eyes filled with warmth and a laugh ready to spill over.')">
+            <span class="moment-pill-badge">Playful Glow</span>
+            <img src="milka/WhatsApp Image 2026-08-18 at 9.14.03 PM.jpeg" alt="Milka in the Open Sunshine" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">The Glow of Simple Happiness</h4>
+            <p class="moment-caption-prose">
+              The sun itself seems to find its favorite reflection in your presence. There is an effortless sweetness here that proves beauty is most potent when it is natural and lighthearted.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Golden Warmth</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/WhatsApp Image 2026-08-18 at 9.14.28 PM.jpeg', 'Midnight Velvet Elegance', 'Wrapped in a classy black coat and heels, turning around with a heartwarming, sophisticated presence.')">
+            <span class="moment-pill-badge">High Elegance</span>
+            <img src="milka/WhatsApp Image 2026-08-18 at 9.14.28 PM.jpeg" alt="Milka in Elegant Black Coat" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">Grace in Velvet and Heels</h4>
+            <p class="moment-caption-prose">
+              Here you embody sophisticated poise. The dark coat and graceful posture reveal a woman of confidence and distinguished character, turning toward the camera with warmth.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Timeless Class</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 5 -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/WhatsApp Image 2026-08-18 at 9.15.32 PM.jpeg', 'Playful Campus Kiss', 'Blowing a sweet playful kiss under the bright campus sky, showing your fun and spirited personality.')">
+            <span class="moment-pill-badge">Spirited Fun</span>
+            <img src="milka/WhatsApp Image 2026-08-18 at 9.15.32 PM.jpeg" alt="Milka Playful Campus Expression" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">Spirited Sunshine and Wit</h4>
+            <p class="moment-caption-prose">
+              Leaning against the handrail in crisp white and bold sneakers, blowing a playful kiss to the lens. This captures the spirited and teasing humor that makes conversations with you an absolute delight.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Pure Joy</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 6 -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/WhatsApp Image 2026-08-18 at 9.15.33 PM.jpeg', 'Serenity on Campus Steps', 'Eyes gently resting, arms resting on the handrails, soaking in the tranquility of the academic day.')">
+            <span class="moment-pill-badge">Peaceful Composure</span>
+            <img src="milka/WhatsApp Image 2026-08-18 at 9.15.33 PM.jpeg" alt="Milka Serene Campus Moment" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">Peaceful Composure in the Sun</h4>
+            <p class="moment-caption-prose">
+              With eyes softly closed, welcoming the daylight across your face. It speaks of a woman who possesses deep interior peace, steady in her university journey and confident in her tomorrow.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Quiet Strength</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 7 -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/WhatsApp Image 2026-08-18 at 9.17.16 PM.jpeg', 'Gazing Over Valley Hills', 'Standing beside the rustic wooden fence, looking straight into the lens with gentle confidence and deep hills behind.')">
+            <span class="moment-pill-badge">Magnetic Gaze</span>
+            <img src="milka/WhatsApp Image 2026-08-18 at 9.17.16 PM.jpeg" alt="Milka Overlooking Rolling Hills" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">The Magnetic Direct Gaze</h4>
+            <p class="moment-caption-prose">
+              Standing by the rustic wooden fence with the grand mountains rising behind you. That direct look into the lens is unforgettable; it commands attention with gentle, quiet authority.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Majestic Vista</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 8 (m3.jpeg) -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/m3.jpeg', 'Gentle Sunbeam Bliss', 'Eyes closed in blissful tranquility on the sunlit path, draped in graceful black and a white knitted beret.')">
+            <span class="moment-pill-badge">Tranquil Grace</span>
+            <img src="milka/m3.jpeg" alt="Milka Peaceful Pathway Pose" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">Sunlight Kissed Serenity</h4>
+            <p class="moment-caption-prose">
+              Along the pathway under green trees, you pause with eyes shut in pure contentment. It is a portrait of a gentle soul who knows how to savor peace in a bustling universe.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Sweet Repose</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 9 (m4.jpeg) -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/m4.jpeg', 'Fashionable Chic on the Terraces', 'Sunglasses, stylish brown skirt, heels, and a charming tilt of the head that commands admiration.')">
+            <span class="moment-pill-badge">Chic Confidence</span>
+            <img src="milka/m4.jpeg" alt="Milka in Chic Sunglasses and Skirt" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">Chic Radiance and Modern Glamour</h4>
+            <p class="moment-caption-prose">
+              With your sunglasses on and a flowing skirt, turning around with that radiant tilt. You carry an effortless flair that makes you look like a queen walking through a storybook garden.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Urban Royalty</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 10 (mil1.jpeg) -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/mil1.jpeg', 'Contemplating Vast Horizons', 'Looking out over the deep green valley, dreaming of wide horizons and the bright future ahead.')">
+            <span class="moment-pill-badge">Visionary Soul</span>
+            <img src="milka/mil1.jpeg" alt="Milka Looking Out at Valley Horizon" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">Looking Out Towards Great Horizons</h4>
+            <p class="moment-caption-prose">
+              Looking out into the vast valley from behind the rustic fence. It captures your vision, showing a woman destined for greatness who looks forward to conquering all that lies ahead.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Endless Horizons</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 11 (milk2.jpeg) -->
+        <div class="moment-card">
+          <div class="moment-media" onclick="openLightbox('milka/milk2.jpeg', 'The Iconic Contagious Smile', 'A radiant, full smile in the open sunlight, leaning back playfully, exuding total charm.')">
+            <span class="moment-pill-badge">Infectious Joy</span>
+            <img src="milka/milk2.jpeg" alt="Milka Radiant Laugh and Pose" loading="lazy" />
+            <div class="moment-zoom-action">🔍</div>
+          </div>
+          <div class="moment-details">
+            <h4 class="moment-caption-title">The Smile That Captivated My Heart</h4>
+            <p class="moment-caption-prose">
+              This is the smile that started it all. Unfiltered, spontaneous, full of light, and bursting with joy. This is why hearing you laugh is something I would never grow tired of.
+            </p>
+            <div class="moment-footer-bar">
+              <span>Irresistible Smile</span>
+              <button class="heart-cherish-btn" onclick="cherishPhoto(this)">❤️ <span>Cherish</span></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================================
+         RESILIENCE & PRIDE SANCTUARY
+         ========================================================== -->
+    <section class="resilience-haven" id="resilience">
+      <div class="resilience-vault">
+        <div class="section-eyebrow-luxury" style="color: var(--gold-primary);">A Haven of Strength</div>
+        <h3 class="resilience-vault-title">Stand Tall, You Are Wonderfully Made</h3>
+        <div class="resilience-vault-prose">
+          Milka, university life and the journey of growing into your destiny can present heavy days, demanding tasks, and challenging moments. Whenever the road feels steep, I want you to remember the immense resilience residing inside you.
+        </div>
+        <div class="resilience-vault-prose">
+          I am profoundly proud of the woman you are, proud of the wisdom you demonstrate, and proud of the dedication with which you carry your life. Never doubt your worth or dim your light for anything in this world. Treat yourself with deep tenderness and celebrate every step of your progress.
+        </div>
+
+        <div class="resilience-pillars">
+          <div class="pillar-card">
+            <div class="pillar-icon">🌱</div>
+            <div class="pillar-heading">Resilient Spirit</div>
+            <div class="pillar-text">Capable of blooming with grace in every season life brings your way.</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">✨</div>
+            <div class="pillar-heading">Brilliant Mind</div>
+            <div class="pillar-text">Walking your university path with intelligence, purpose, and distinction.</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">🛡️</div>
+            <div class="pillar-heading">Tender Self Care</div>
+            <div class="pillar-text">Remembering to rest, nourish your soul, and prioritize your peace of mind.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         WAX SEAL CONFESSION LETTER
+         ========================================================== -->
+    <section class="wax-letter-stage">
+      <div class="wax-seal-container" onclick="openLetterModal()">
+        <div class="royal-wax-stamp">💌</div>
+        <h3 class="wax-envelope-title">An Intimate Letter Just For Milka</h3>
+        <p class="wax-envelope-desc">Click to break the royal wax seal and unfold the handwritten letter</p>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         PLAYFUL INTERACTION & VERDICT
+         ========================================================== -->
+    <section class="playful-haven">
+      <div class="playful-box">
+        <h3 class="playful-title">A Quick Little Query For You</h3>
+        <p class="playful-intro">Because your smile is genuinely radiant, answer this one vital question:</p>
+
+        <div class="playful-cluster">
+          <button class="interactive-btn btn-action-yes" onclick="displayVerdict('yes')">
+            <span>Yes, keep making me smile</span> <span>🌸</span>
+          </button>
+          <button class="interactive-btn btn-action-humor" onclick="displayVerdict('tease')">
+            <span>Only if you promise never to stop teasing</span> <span>😏</span>
+          </button>
+          <button class="interactive-btn btn-action-yes" onclick="displayVerdict('laugh')">
+            <span>My laugh is indeed elite</span> <span>👑</span>
+          </button>
+        </div>
+
+        <div class="verdict-reveal-box" id="verdictBox">
+          <div class="verdict-heading" id="verdictTitle">A Million Smiles For Milka</div>
+          <div class="verdict-message" id="verdictMsg">Your happiness is a priority. Thank you for reading with an open heart.</div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+
+  <!-- ==========================================================
+       MODALS: LIGHTBOX & PARCHMENT LETTER
+       ========================================================== -->
+  
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox(event)">
+    <div class="lightbox-card" onclick="event.stopPropagation()">
+      <button class="modal-close-royal" onclick="closeLightboxDirect()">✕</button>
+      <div class="lightbox-photo-stage">
+        <img src="" id="lightboxImg" alt="Milka High Definition" />
+      </div>
+      <div class="lightbox-info-stage">
+        <div class="chapter-badge-royal" style="color: var(--gold-primary);">
+          <span>Moment in Focus</span> <span>❦</span> <span>Milka</span>
+        </div>
+        <h3 id="lightboxTitle" style="font-family: var(--font-serif); font-size: 2.1rem; color: #fff; margin: 10px 0 16px;"></h3>
+        <p id="lightboxDesc" style="font-size: 1.3rem; color: var(--text-soft); line-height: 1.85;"></p>
+        <div style="margin-top: 32px;">
+          <button class="btn-rose-luxury" onclick="triggerHeartExplosion()">
+            <span>Send Love and Hugs</span> <span>💖</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Parchment Letter Modal -->
+  <div class="letter-modal" id="letterModal" onclick="closeLetterModal(event)">
+    <div class="parchment-letter-royal" onclick="event.stopPropagation()">
+      <button class="modal-close-royal" style="color: #631024; border-color: rgba(99, 16, 36, 0.3);" onclick="closeLetterModalDirect()">✕</button>
+      <h2>Dearest Milka</h2>
+      <p>
+        If these words find you at the beginning of your morning or in the quiet hours of evening, I hope they bring a soft smile to your face.
+      </p>
+      <p>
+        Life often brings us into contact with people who drift away as quickly as they arrived. Yet you remained rooted in my memory. When we were in high school, it was your natural charm and beauty that caught my attention, but it was getting to know your personality over that year of quiet attraction that made a lasting impression.
+      </p>
+      <p>
+        Now that we are navigating our university years on different campuses, I still treasure every conversation we share. Your laughter remains one of the most heartwarming sounds I have ever encountered.
+      </p>
+      <p>
+        I do not ask for hasty promises or sudden titles. I only wanted to share my genuine truth with clarity, maturity, and honor. I choose to focus on you with intentional discipline, respecting your space, your pace, and your peace.
+      </p>
+      <p>
+        Never forget how deeply capable, resilient, and beautiful you are. Take good care of your heart and soul, and know that someone is cheering for you with all sincerity.
+      </p>
+      <div class="parchment-sign-off">
+        Always with respect and honest warmth.
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-emblem">🌹</div>
+    <div class="footer-dedication">Crafted with Deliberate Devotion, Elegance, and Truth</div>
+    <div class="footer-fine-print">For Milka • A Light That Shines Beyond Numbers</div>
+  </footer>
+
+  <!-- ==========================================================
+       JAVASCRIPT: PARALLAX, PETALS, AUDIO, AND MODALS
+       ========================================================== -->
+  <script>
+    /* ==================== 1. DYNAMIC PARALLAX BACKGROUND ==================== */
+    const parallaxBg = document.getElementById('parallaxBg');
+    window.addEventListener('scroll', () => {
+      const scrolled = window.pageYOffset;
+      parallaxBg.style.transform = `translate3d(0, ${scrolled * 0.15}px, 0) scale(1.05)`;
+    });
+
+    /* ==================== 2. FLOATING PETALS & STARS CANVAS ==================== */
+    const canvas = document.getElementById('particles-canvas');
+    const ctx = canvas.getContext('2d');
+
+    let width = canvas.width = window.innerWidth;
+    let height = canvas.height = window.innerHeight;
+
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    });
+
+    const particles = [];
+    const petalColors = ['#f8adc4', '#e3386d', '#fae8b4', '#fdf0f4', '#e6be68'];
+
+    class Particle {
+      constructor() {
+        this.reset();
+      }
+
+      reset() {
+        this.x = Math.random() * width;
+        this.y = Math.random() * -height;
+        this.size = Math.random() * 9 + 4;
+        this.speedY = Math.random() * 1.3 + 0.6;
+        this.speedX = Math.random() * 1.2 - 0.6;
+        this.rotation = Math.random() * Math.PI * 2;
+        this.rotSpeed = (Math.random() - 0.5) * 0.035;
+        this.color = petalColors[Math.floor(Math.random() * petalColors.length)];
+        this.opacity = Math.random() * 0.55 + 0.25;
+        this.isStar = Math.random() > 0.6;
+      }
+
+      update() {
+        this.y += this.speedY;
+        this.x += Math.sin(this.y * 0.008) * 0.9 + this.speedX;
+        this.rotation += this.rotSpeed;
+
+        if (this.y > height + 25) {
+          this.reset();
+          this.y = -15;
+        }
+      }
+
+      draw() {
+        ctx.save();
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.rotation);
+        ctx.globalAlpha = this.opacity;
+
+        if (this.isStar) {
+          ctx.fillStyle = '#fae8b4';
+          ctx.beginPath();
+          ctx.arc(0, 0, this.size * 0.35, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          ctx.fillStyle = this.color;
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.bezierCurveTo(this.size, -this.size, this.size * 1.6, this.size * 0.6, 0, this.size * 2);
+          ctx.bezierCurveTo(-this.size * 1.6, this.size * 0.6, -this.size, -this.size, 0, 0);
+          ctx.fill();
+        }
+
+        ctx.restore();
+      }
+    }
+
+    for (let i = 0; i < 50; i++) {
+      particles.push(new Particle());
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, width, height);
+      particles.forEach(p => {
+        p.update();
+        p.draw();
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    /* ==================== 3. CLICK HEARTS EXPLOSION ==================== */
+    const heartSymbols = ['💖', '🌸', '✨', '🌹', '💕', '💫', '👑'];
+    document.addEventListener('click', (e) => {
+      const heart = document.createElement('div');
+      heart.className = 'flying-heart';
+      heart.innerText = heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
+      heart.style.left = e.clientX + 'px';
+      heart.style.top = e.clientY + 'px';
+      heart.style.setProperty('--shiftX', (Math.random() * 90 - 45) + 'px');
+      heart.style.setProperty('--shiftR', (Math.random() * 60 - 30) + 'deg');
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 1600);
+    });
+
+    function triggerHeartExplosion() {
+      for (let i = 0; i < 15; i++) {
+        setTimeout(() => {
+          const heart = document.createElement('div');
+          heart.className = 'flying-heart';
+          heart.innerText = heartSymbols[Math.floor(Math.random() * heartSymbols.length)];
+          heart.style.left = (window.innerWidth / 2 + (Math.random() * 240 - 120)) + 'px';
+          heart.style.top = (window.innerHeight / 2 + (Math.random() * 180 - 90)) + 'px';
+          heart.style.setProperty('--shiftX', (Math.random() * 140 - 70) + 'px');
+          heart.style.setProperty('--shiftR', (Math.random() * 90 - 45) + 'deg');
+          document.body.appendChild(heart);
+          setTimeout(() => heart.remove(), 1600);
+        }, i * 65);
+      }
+    }
+
+    /* ==================== 4. ROMANTIC AUDIO SYNTHESIZER ==================== */
+    let audioCtx = null;
+    let isPlayingAudio = false;
+    let melodyTimer = null;
+
+    const chords = [
+      [261.63, 329.63, 392.00, 523.25], // C Major
+      [220.00, 261.63, 329.63, 440.00], // A minor
+      [174.61, 220.00, 261.63, 349.23], // F Major
+      [196.00, 246.94, 293.66, 392.00]  // G Major
+    ];
+    let chordIdx = 0;
+    let noteIdx = 0;
+
+    function playSoftNote(freq, duration = 1.8) {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.09, audioCtx.currentTime + 0.12);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration);
+    }
+
+    function stepMelody() {
+      if (!isPlayingAudio) return;
+      const currentChord = chords[chordIdx];
+      const freq = currentChord[noteIdx];
+      playSoftNote(freq, 2.4);
+
+      noteIdx++;
+      if (noteIdx >= currentChord.length) {
+        noteIdx = 0;
+        chordIdx = (chordIdx + 1) % chords.length;
+      }
+
+      melodyTimer = setTimeout(stepMelody, 520);
+    }
+
+    const audioToggleBtn = document.getElementById('audioToggleBtn');
+    const audioIcon = document.getElementById('audioIcon');
+    const audioText = document.getElementById('audioText');
+
+    audioToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (!isPlayingAudio) {
+        isPlayingAudio = true;
+        audioIcon.innerText = '🔊';
+        audioText.innerText = 'Playing';
+        audioToggleBtn.style.borderColor = 'var(--gold-primary)';
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        stepMelody();
+      } else {
+        isPlayingAudio = false;
+        audioIcon.innerText = '🎵';
+        audioText.innerText = 'Melody';
+        audioToggleBtn.style.borderColor = 'rgba(230, 190, 104, 0.5)';
+        clearTimeout(melodyTimer);
+      }
+    });
+
+    /* ==================== 5. LIGHTBOX MODAL HANDLERS ==================== */
+    const lightboxModal = document.getElementById('lightboxModal');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxDesc = document.getElementById('lightboxDesc');
+
+    function openLightbox(imgSrc, title, desc) {
+      lightboxImg.src = imgSrc;
+      lightboxTitle.innerText = title;
+      lightboxDesc.innerText = desc;
+      lightboxModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      if (audioCtx && isPlayingAudio) {
+        playSoftNote(523.25, 0.8);
+      }
+    }
+
+    function closeLightbox(e) {
+      lightboxModal.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    function closeLightboxDirect() {
+      lightboxModal.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    /* ==================== 6. PARCHMENT LETTER HANDLERS ==================== */
+    const letterModal = document.getElementById('letterModal');
+
+    function openLetterModal() {
+      letterModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      triggerHeartExplosion();
+    }
+
+    function closeLetterModal(e) {
+      letterModal.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    function closeLetterModalDirect() {
+      letterModal.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    /* ==================== 7. CHERISH BUTTON INTERACTION ==================== */
+    function cherishPhoto(btn) {
+      event.stopPropagation();
+      btn.innerHTML = '💖 <span>Cherished!</span>';
+      btn.style.background = 'var(--rose-vivid)';
+      btn.style.color = '#fff';
+      triggerHeartExplosion();
+    }
+
+    /* ==================== 8. VERDICT RESPONSES ==================== */
+    function displayVerdict(type) {
+      const box = document.getElementById('verdictBox');
+      const title = document.getElementById('verdictTitle');
+      const msg = document.getElementById('verdictMsg');
+
+      box.style.display = 'block';
+      triggerHeartExplosion();
+
+      if (type === 'yes') {
+        title.innerText = 'A Gentle Promise to You 🌸';
+        msg.innerText = 'Bringing genuine joy and smiles to your face will always be an honor. You deserve days filled with peace, warmth, and steady happiness.';
+      } else if (type === 'tease') {
+        title.innerText = 'A Deal Sealed in Laughter 😏';
+        msg.innerText = 'Promise acknowledged! Playful banter and sincere admiration are guaranteed. Your deep laugh is far too delightful to ever let a day pass in silence.';
+      } else if (type === 'laugh') {
+        title.innerText = 'Undisputed Queen of Laughter 👑';
+        msg.innerText = 'It truly is unmatched. Deep, contagious, and magnificent. Keep laughing with your whole heart, Milka!';
+      }
+
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+</body>
+</html>
